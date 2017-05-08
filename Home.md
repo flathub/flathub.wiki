@@ -1,8 +1,15 @@
 Flathub is a service for hosting and distributing Flatpak applications that is under active development. If you are new to Flathub, you might want to start with the [homepage](https://flathub.org).
 
+## Key links
+
+* [Build recipes](https://github.com/flathub/)
+* [Build status](http://flathub.org/builds/#/)
+* [Guidelines for submitting apps to Flathub](Submission-Guidelines)
+* [Guidelines for reviewing apps](Review-Guidelines)
+
 ## v1 specification
 
-Initial set of goals for the initial Flathub implementation:
+Initial set of goals for the initial Flathub implementation, as agreed on [21 March](Minutes,-21-March-2017):
 
 * Git tree containing recipes, or links to recipes
 * Review and CI pipeline to build the recipes
@@ -19,14 +26,6 @@ Initial set of goals for the initial Flathub implementation:
 * Contributor agreement for uploaders to carry liability for what they upload
 * Disclaimer that Flathub has no obligation to distribute anything
 * Build status and logs (could be Travis)
-
-## Key links
-
-* [Build recipes](https://github.com/flathub/)
-* [Build status](http://flathub.org/builds/#/)
-* [Flathub homepage](http://flathub.org/)
-* [Submission guidelines](Submission-Guidelines)
-* [Review guidelines](Review-Guidelines)
 
 ## Minutes
 
