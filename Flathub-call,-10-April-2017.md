@@ -1,5 +1,3 @@
-# Flathub call, 10 April 2017
-
 ## Attendees
 
  * Cosimo
