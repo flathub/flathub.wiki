@@ -30,4 +30,4 @@ Initial set of goals for the initial Flathub implementation:
 
 ## Meeting minutes
 
-* [10-04-2017](Flathub-April-10th,-2017)
+* [10-04-2017](Minutes,-10-April-2017)
