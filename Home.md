@@ -2,10 +2,12 @@ Flathub is a service for hosting and distributing Flatpak applications that is u
 
 ## Key links
 
-* [Build recipes](https://github.com/flathub/)
-* [Build status](http://flathub.org/builds/#/)
-* [Guidelines for submitting apps to Flathub](Submission-Guidelines)
-* [Guidelines for reviewing apps](Review-Guidelines)
+* [Recipes](https://github.com/flathub/) - build manifests for Flathub hosted applications
+* [Flathub build status](http://flathub.org/builds/#/)
+
+Guidelines:
+* [Submitting apps to Flathub](Submission-Guidelines)
+* [Reviewing apps](Review-Guidelines)
 
 ## v1 specification
 
