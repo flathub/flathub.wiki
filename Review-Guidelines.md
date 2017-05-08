@@ -1,0 +1,37 @@
+The goal of these guidelines is to ensure that the applications hosted on Flathub are safe to use and integrate well in the desktop experience.
+
+# License
+
+At this point, all content hosted on Flatpak must be under an acceptable open-source license.
+
+# Repository layout
+
+Each application recipe is hosted in its own repository, together with supporting data such as patches an scripts that are referenced from the manifest. The repository must be named after the application ID, and the recipe should be at the top level, and also be named after the application ID, with the extension .json.
+
+For example, for gnome-recipes (whose application ID is org.gnome.Recipes), the repository is org.gnome.Recipes, and
+the recipe is called org.gnome.Recipes.json.
+
+# Stable releases, reproducible builds
+
+At this point, Flathub is only hosting stable application releases, not development snapshots. Therefore, the recipe
+should refer to tarballs or git tags, not just the tip of a branch.
+
+In case you build from a git tag, please specify both the tag name and the commit id, like so:
+```
+   "branch": "1.0.4",
+   "commit": "cdfb19b90587bc0c44404fae30c139f9ec1cca5c"
+```
+This makes the build reproducible, since a tag can otherwise change its value over time. You can also use only a commit, but specifying a tag name if there is one is good for readability.
+
+# Branches and runtimes
+
+Flathub always builds in the flatpak branchname "stable", and it always passes --default-name=stable, so you don't need to specify a branch key. But if you do (not recommended), it must be "stable".
+
+Flathub requires that you build against an sdk that is itself hosted on Flathub. The same goes for sdk extensions that may be required to build your application. The easiest way to see what runtimes are currently available is to install the flathub remote and use
+```
+flatpak remote-ls --runtime flathub
+```
+
+# Desktop integration
+
+All applications in flathub **must** ship with appstream data, and export a desktop file and an application icon.
