@@ -1,4 +1,4 @@
-Notes from the Flathub discussion at the GTK Hackfest in London, 21 March 1017. These are in addition to the [v1 specification](wiki).
+Notes from the Flathub discussion at the GTK Hackfest in London, 21 March 1017. These are in addition to the [v1 specification](Home).
 
 ## Action items
 
