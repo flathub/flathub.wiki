@@ -15,9 +15,9 @@
 ## Minutes
 
  * What happened since last call
-   * requests repository was renamed
-   * bunch of new stuff got built
-   * we have a mailing list for the review/maintenance team, not sure if it's really working though
+   * Requests repository was renamed
+   * Bunch of new stuff got built
+   * We have a mailing list for the review/maintenance team, not sure if it's really working though
    * Allan chatted with Neil about legal framework stuff, this is blocking a more wide announcement
 
  * Mailing list may not be properly working
