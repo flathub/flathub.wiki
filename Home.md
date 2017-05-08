@@ -1,4 +1,4 @@
-Flathub is a service for hosting and distributing Flatpak applications that is under active development. If you are new to Flathub, you might want to start with the (homepage)[https://flathub.org].
+Flathub is a service for hosting and distributing Flatpak applications that is under active development. If you are new to Flathub, you might want to start with the [homepage](https://flathub.org).
 
 ## v1 specification
 
@@ -28,6 +28,8 @@ Initial set of goals for the initial Flathub implementation:
 * [Submission guidelines](Submission-Guidelines)
 * [Review guidelines](Review-Guidelines)
 
-## Meeting minutes
+## Minutes
 
-* [10-04-2017](Minutes,-10-April-2017)
+* [21 March 2017](Minutes,-21-March-2017)
+* [10 April 2017](Minutes,-10-April-2017)
+* [24 April 2017](Minutes,-24-April-2017)
