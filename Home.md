@@ -13,15 +13,15 @@ Guidelines:
 
 Initial set of goals for the initial Flathub implementation, as agreed on [21 March](Minutes,-21-March-2017):
 
-* Git tree containing recipes, or links to recipes
-* Review and CI pipeline to build the recipes
-* x86 and ARM V7/V8 builders
-* Team responsible for maintenance, support and licensing
-* PR workflow to make/review changes
-* Server hosting a repository, to distribute binaries
-* Single GPG key
-* Static website with: home page, contact details, disclaimers, download link for the repository .flatpakrepo file
-* Only distribute applications that are Free Software or that use "extra data" downloads at install time
+* ~~Git tree containing recipes, or links to recipes~~
+* ~~Review and CI pipeline to build the recipes~~
+* ~~x86 and ARM V7/V8 builders~~
+* ~~Team responsible for maintenance~~, support and licensing
+* ~~PR workflow to make/review changes~~
+* ~~Server hosting a repository, to distribute binaries~~
+* ~~Single GPG key~~
+* ~~Static website with: home page, contact details, disclaimers, download link for the repository .flatpakrepo file~~
+* ~~Only distribute applications that are Free Software~~ or that use "extra data" downloads at install time
 * Host application screenshots
 * GNOME Foundation to act as incubator: to provide legal organization and infrastructure
 * Archive distributed source code for license compliance
