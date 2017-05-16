@@ -35,3 +35,9 @@ flatpak remote-ls --runtime flathub
 # Desktop integration
 
 All applications in flathub **must** ship with appstream data, and export a desktop file and an application icon.
+
+The appstream file **must** pass `appstream-util validate-relax` and **should** pass `appstream-util validate-strict`.
+
+The desktop file **must** pass `desktop-file-validate`.
+
+Installed icons **should** be scalable SVGs or provide high resolution PNGs.
