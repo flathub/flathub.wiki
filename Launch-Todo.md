@@ -1,7 +1,7 @@
 ## Legal
 
 * Contributor/uploader agreement and end-user terms of use
-** Initial queries sent to GNOME legal counsel by ramcq/nmcgovern, 2017-06-05
+ * Initial queries sent to GNOME legal counsel by ramcq/nmcgovern, 2017-06-05
 
 ## Infrastructure
 
