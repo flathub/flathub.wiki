@@ -34,6 +34,8 @@ flatpak remote-ls --runtime flathub
 
 # Desktop integration
 
+Currently flathub is focused on graphical desktop applications and not CLI/TUI applications.
+
 All applications in flathub **must** ship with appstream data, and export a desktop file and an application icon.
 
 The appstream file **must** pass `appstream-util validate-relax` and **should** pass `appstream-util validate-strict`.
