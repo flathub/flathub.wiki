@@ -40,6 +40,8 @@ All applications in flathub **must** ship with appstream data, and export a desk
 
 The appstream file **must** pass `appstream-util validate-relax` and **should** pass `appstream-util validate-strict`.
 
+The appstream file **should** include releases with versions and ideally changelogs.
+
 The desktop file **must** pass `desktop-file-validate`.
 
 Installed icons **should** be scalable SVGs or provide high resolution PNGs.
