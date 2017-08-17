@@ -25,7 +25,7 @@ This makes the build reproducible, since a tag can otherwise change its value ov
 
 # Branches and runtimes
 
-Flathub always builds in the flatpak branchname "stable", and it always passes --default-name=stable, so you don't need to specify a branch key. But if you do (not recommended), it must be "stable".
+Flathub always builds in the flatpak branchname "stable", and it always passes --default-branch=stable, so you don't need to specify a branch key. But if you do (not recommended), it must be "stable".
 
 Flathub requires that you build against an sdk that is itself hosted on Flathub. The same goes for sdk extensions that may be required to build your application. The easiest way to see what runtimes are currently available is to install the flathub remote and use
 ```
