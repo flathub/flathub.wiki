@@ -2,7 +2,7 @@ The goal of these guidelines is to ensure that the applications hosted on Flathu
 
 # License
 
-At this point, all content hosted on Flatpak must be under an acceptable open-source license.
+All content hosted on Flathub must allow for redistribution and the license must be correct in the appdata file.
 
 # Repository layout
 
@@ -45,3 +45,21 @@ The appstream file **should** include releases with versions and ideally changel
 The desktop file **must** pass `desktop-file-validate`.
 
 Installed icons **should** be scalable SVGs or provide high resolution PNGs.
+
+# Review process
+
+All reviews happen via comments on PR's. We also have [labels](https://github.com/flathub/flathub/labels) to make note the status of a PR which is useful when no actions have happened over a long period.
+
+## Post-review
+
+Once a PR has been reviewed the steps to take after:
+
+1. Create the new repository under the [flathub](https://github.com/flathub) organization
+2. Push their latest commits to it (optionally rebase the commits)
+3. In *Settings > Branches* mark `master` as protected to preserve history
+4. Add the author of the PR in *Settings > Collaborators & Teams > Collaborators*
+5. Close the PR linking to this new repository
+
+A script to aid in steps 1, 2, and 5 can be found here: https://gist.github.com/TingPing/62714aea793856e42c7c556dc46caf49
+
+This script does require installing `gh` via `npm` and does require some configuration.
