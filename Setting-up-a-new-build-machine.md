@@ -37,3 +37,5 @@ After this you will have a worker setup in the `worker` directory. You can add p
     ExecStart=/mnt/builder/sandbox/bin/buildbot-worker start --nodaemon
     Environment=PATH=/opt/rh/rh-git29/root/usr/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin
     Environment=PERL5LIB=/opt/rh/rh-git29/root/usr/share/perl5/vendor_perl
+    Environment=LD_LIBRARY_PATH=/opt/rh/httpd24/root/usr/lib64
+
