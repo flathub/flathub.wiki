@@ -10,6 +10,10 @@ You also need a somewhat recent version of libappstream-glib that has support fo
 Then you need to install the basic buildbot and flatpak build dependencies:
 `yum install python-virtualenv gcc flatpak-builder ostree git bzr elfutils libappstream-glib`
 
+We also need a newer git:
+`yum install centos-release-scl`
+`yum install rh-git29`
+
 Then create a user for the builder ("builder" in the examples below) and allocate a directory with space for the builds (/mnt/builder in the examples).
 
 Now you need to set up a buildbot worker. We use virtualenv for this:
@@ -32,3 +36,5 @@ After this you will have a worker setup in the `worker` directory. You can add p
     Group=builder
     WorkingDirectory=/mnt/builder/worker
     ExecStart=/mnt/builder/sandbox/bin/buildbot-worker start --nodaemon
+    Environment=PATH=/opt/rh/rh-git29/root/usr/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin
+    Environment=PERL5LIB=/opt/rh/rh-git29/root/usr/share/perl5/vendor_perl
