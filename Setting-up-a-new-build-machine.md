@@ -11,8 +11,7 @@ Then you need to install the basic buildbot and flatpak build dependencies:
 `yum install python-virtualenv gcc flatpak-builder ostree git bzr elfutils libappstream-glib`
 
 We also need a newer git:
-`yum install centos-release-scl`
-`yum install rh-git29`
+`yum install centos-release-scl; yum install rh-git29`
 
 Then create a user for the builder ("builder" in the examples below) and allocate a directory with space for the builds (/mnt/builder in the examples).
 
