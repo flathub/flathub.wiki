@@ -63,3 +63,7 @@ Once a PR has been reviewed the steps to take after:
 A script to aid in steps 1, 2, and 5 can be found here: https://gist.github.com/TingPing/62714aea793856e42c7c556dc46caf49
 
 This script does require installing `gh` via `npm` and does require some configuration.
+
+## Once merged
+
+Here are some documentation on how to maitain your application once it is accepted into flathub: [[Maintaining-an-application-on-flathub]]
