@@ -12,7 +12,7 @@ You can track your build status and follow the build logs for current and histor
 
 ## Test builds and pull requests
 
-Buildbot also monitors the comments on any pull requests in your repostory, and if the include the magic word "bot, build" then it will start a test build. Test builds are similar to regular build, except the results are thrown away instead of being reported into the flathub repo.
+Buildbot also monitors the comments on any pull requests in your repostory, and if the include the magic word "bot, build" (by a repo collaborator or owner) then it will start a test build. Test builds are similar to regular build, except the results are thrown away instead of being reported into the flathub repo.
 
 This is a great way to do updates, you do an update locally and tests that it works. Then you can make a pull request against master to verify that it builds on all architectures before you merge it.
 
