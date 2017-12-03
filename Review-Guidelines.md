@@ -2,7 +2,7 @@ The goal of these guidelines is to ensure that the applications hosted on Flathu
 
 # License
 
-All content hosted on Flathub must allow for redistribution and the license must be correct in the appdata file.
+All content hosted on Flathub **must** allow for redistribution and the license **must** be correct in the appdata file.
 
 # Repository layout
 
@@ -13,8 +13,7 @@ the recipe is called org.gnome.Recipes.json.
 
 # Stable releases, reproducible builds
 
-At this point, Flathub is only hosting stable application releases, not development snapshots. Therefore, the recipe
-should refer to tarballs or git tags, not just the tip of a branch.
+At this point, Flathub is only hosting stable application releases not development snapshots. Therefore, the manifest **should** refer to tarballs or git tags and **must** not be the tip of a branch.
 
 In case you build from a git tag, please specify both the tag name and the commit id, like so:
 ```
