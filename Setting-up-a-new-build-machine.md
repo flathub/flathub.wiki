@@ -2,7 +2,8 @@ Here are some instructions for how to set up a flathub build machine.
 
 First you need to get assigned a worker name and a password for that worker. Ask in #flatpak about this.
 
-Then you need an OS with a recent enough flatpak installed. The current intel build machines use CentOS7, which will be used as an example here. 
+Then you need an OS with a recent enough flatpak installed. The current intel build machines use CentOS7, which will be used as an example here. Make sure that the clocks and timezones are set up correctly. `systemctl enable ntpd` should be enough to get this right.
+
 New flatpak builds are available for CentOS [here](https://copr.fedorainfracloud.org/coprs/amigadave/flatpak-epel7/repo/epel-7/amigadave-flatpak-epel7-epel-7.repo)
 
 You also need a somewhat recent version of libappstream-glib that has support for screenshot mirroring. A centos copr for this is [here](https://copr.fedorainfracloud.org/coprs/alexl/appstream-epel7/repo/epel-7/alexl-appstream-epel7-epel-7.repo)
