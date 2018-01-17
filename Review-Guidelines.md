@@ -11,6 +11,13 @@ Each application recipe is hosted in its own repository, together with supportin
 For example, for gnome-recipes (whose application ID is org.gnome.Recipes), the repository is org.gnome.Recipes, and
 the recipe is called org.gnome.Recipes.json.
 
+# Application IDs
+
+The application ID needs to be unique to the developer of the application and the convention for this is to
+be based on the reverse-DNS of the project, e.g. `org.project.Application`. Application IDs however do not
+support all the same characters as DNS such as `-` or elements starting with a digit. The convention for
+these is to replace `-` with `_` and prefix leading digits with `_` e.g. `org.7-zip` would turn into `org._7_zip`.
+
 # Stable releases, reproducible builds
 
 At this point, Flathub is only hosting stable application releases not development snapshots. Therefore, the manifest **should** refer to tarballs or git tags and **must** not be the tip of a branch.
