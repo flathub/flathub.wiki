@@ -154,7 +154,7 @@ All reviews happen via comments on PR's. We also have [labels](https://github.co
 
 ### Post-review
 
-Once a PR has been reviewed the steps to take after:
+Once a PR has been reviewed the steps for reviewers to take after:
 
 1. Create a new repository matching the application-id under the
 [flathub](https://github.com/flathub) organization
@@ -169,4 +169,4 @@ Note this script does require installing `gh` via `npm` and does require some co
 
 ## Maintainance
 
-Here are some documentation on how to maitain your application once it is accepted into flathub: [[Maintaining-an-application-on-flathub]]
+Here are some documentation on how to maintain your application once it is accepted into flathub: [[Maintaining-an-application-on-flathub]]
