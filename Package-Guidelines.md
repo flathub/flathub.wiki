@@ -76,6 +76,8 @@ application icon.
 
 #### Appstream
 
+See https://www.freedesktop.org/software/appstream/docs/index.html
+
 - **must** pass `appstream-util validate-relax` and **should** pass
 `appstream-util validate-strict`.
 
@@ -86,6 +88,8 @@ application icon.
 - If not upstream'd it **must** have the `CC0-1.0` `metadata_license`.
 
 #### Desktop
+
+See https://standards.freedesktop.org/desktop-entry-spec/desktop-entry-spec-latest.html
 
 - **must** pass `desktop-file-validate`.
 
