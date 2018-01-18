@@ -83,6 +83,8 @@ application icon.
 
 - **should** contain OARS information: https://hughsie.github.io/oars/
 
+- If not upstream'd it **must** have the `CC0-1.0` `metadata_license`.
+
 #### Desktop
 
 - **must** pass `desktop-file-validate`.
