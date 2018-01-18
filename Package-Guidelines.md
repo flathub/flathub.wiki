@@ -8,7 +8,7 @@ If you have any further questions please join `#flatpak` on ircs://chat.freenode
 ## Submission
 
 To submit a new package you open a pull request against `new-pr` branch in the
-[[flathub/flathub]] repository. See below for the requirements.
+[flathub/flathub](https://github.com/flathub/flathub) repository. See below for the requirements.
 
 ## Application Requirements
 
