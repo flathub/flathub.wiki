@@ -85,7 +85,7 @@ Then from within your manifest you can include the `.json` files directly:
 "modules": [
   "shared-modules/SDL/SDL-1.2.15.json",
   {
-    "foo"
+    "name": "foo"
   }
 ]
 ```
