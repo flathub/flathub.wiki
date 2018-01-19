@@ -62,6 +62,34 @@ run:
 flatpak remote-ls --runtime --show-details flathub
 ```
 
+### Bundled Dependencies
+
+In most cases the selected runtime will not contain all of the dependencies you need so you will
+have to build and bundle them along with your application. The only thing to note is they should
+match the requirements here such as its license and also take care to check the build directory
+for unnecessary files that can be added to `cleanup` for smaller package sizes.
+
+#### Shared Modules
+
+There are a few dependencies that are common between more than a few packages so to share the
+maintenance burden these have been collected in a repository: [flathub/shared-modules](https://github.com/flathub/shared-modules). These are intended to be used as a submodule like
+so:
+
+```
+git submodule add https://github.com/flathub/shared-modules.git
+```
+
+Then from within your manifest you can include the `.json` files directly:
+
+```json
+"modules": [
+  "shared-modules/SDL/SDL-1.2.15.json",
+  {
+    "foo"
+  }
+]
+```
+
 ### Patches
 
 It is acceptable to use patches to fix issues when necessary but they **should** all be sent
