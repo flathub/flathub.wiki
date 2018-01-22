@@ -5,6 +5,11 @@ and integrate well in the desktop experience.
 
 If you have any further questions please join `#flatpak` on ircs://chat.freenode.net
 
+## Creating a Flatpak
+
+How to create a new Flatpak is beyond the scope of these guidelines. Please visit the [Flatpak documentation](https://flatpak.readthedocs.io) for more information on that. This page is just to explictly
+document the requirements and best practices for applications accepted on Flathub.
+
 ## Submission
 
 To submit a new package you open a pull request against `new-pr` branch in the
