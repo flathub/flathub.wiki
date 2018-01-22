@@ -31,3 +31,4 @@ Initial set of goals for the initial Flathub implementation, as agreed on [21 Ma
 * [21 March 2017](Minutes,-21-March-2017)
 * [10 April 2017](Minutes,-10-April-2017)
 * [24 April 2017](Minutes,-24-April-2017)
+* https://etherpad.gnome.org/p/r.95ec48149aca39d2d864da3b569e14b6
