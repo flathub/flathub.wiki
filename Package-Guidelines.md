@@ -114,6 +114,8 @@ See https://www.freedesktop.org/software/appstream/docs/index.html
 - **must** pass `appstream-util validate-relax` and **should** pass
 `appstream-util validate-strict`.
 
+- **must** include a `description`
+
 - **must** include `releases` with versions and **should** contain changelogs.
 
 - **should** contain OARS information: https://hughsie.github.io/oars/
