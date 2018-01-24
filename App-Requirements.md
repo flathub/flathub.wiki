@@ -80,7 +80,7 @@ It is fine to patch dependencies, but please send these upstream wherever possib
 
 ### Desktop integration
 
-Flathub is primarily focused on graphical desktop applications and not CLI/TUI applications.
+Flathub is primarily focused on graphical desktop applications and not CLI/TUI applications. The following requirements ensure effective desktop integration.
 
 #### Appstream
 
@@ -90,9 +90,9 @@ Appstream is the standard used to provide metadata about applications. Applicati
 
 - include a `description`.
 
-- include `releases` with versions and should include changelogs.
+- include `releases` with versions and include changelogs.
 
-- should include [OARS information](https://hughsie.github.io/oars/), especially for games.
+- include [OARS information](https://hughsie.github.io/oars/), especially for games.
 
 - if application metadata has not been provided by the upstream, license it with [Creative Commons Zero, version 1](https://creativecommons.org/choose/zero/), by stating `CC0-1.0` in `metadata_license`.
 
@@ -110,8 +110,8 @@ Applications must provide application icons at 64×64px and 128×128px sizes. Ap
 
 ### Permissions
 
-The Flatpak sandbox is still a work in progress but we would still like to limit permissions
-as much as possible. See `man flatpak-metadata` for an overview of permissions.
+The Flatpak sandbox is still a work in progress.  However, permissions should still be limited 
+as much as possible (see `man flatpak-metadata` for an overview of permissions).
 
 #### Unrestricted permissions
 
@@ -141,8 +141,8 @@ Talk permissions are largely unrestricted but always try to use the minimum subs
 
 #### Filesystem access
 
-Applications should ideally use [Portals](https://github.com/flatpak/flatpak/wiki/Portals) for
-file access. However, it is often necessary to grant further access. This is acceptable but should be limited as much as possible.
+Applications should ideally use [portals](https://github.com/flatpak/flatpak/wiki/Portals) for
+file access. Further file access is often necessary and is acceptable, although it should be limited as much as possible.
 
 Additional recommendations:
 
