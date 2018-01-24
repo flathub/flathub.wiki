@@ -198,4 +198,4 @@ Note this script does require installing `gh` via `npm` and does require some co
 
 ## Maintainance
 
-Here are some documentation on how to maintain your application once it is accepted into flathub: [[Maintaining-an-application-on-flathub]]
+Here are some documentation on how to maintain your application once it is accepted into flathub: [[App Maintenance]]
