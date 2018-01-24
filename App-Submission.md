@@ -1,5 +1,3 @@
-# Publishing apps on Flathub
-
 This guide is for anyone who wants to publish a desktop app on Flathub. It is primarily intended for app authors.
 
 ## What Flathub offers
