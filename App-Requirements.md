@@ -1,54 +1,46 @@
-# App Requirements
-
 The goal of these requirements is to ensure that the applications hosted on Flathub are safe to use
 and integrate well in the desktop experience.
 
-If you have any further questions please join `#flatpak` on ircs://chat.freenode.net
+If you have any further questions, please ask on `#flatpak` on ircs://chat.freenode.net
 
 ### License
 
-All content hosted on Flathub **must** allow for redistribution and the license **must** be
-correct in the appdata file. Non-redistributable files can be downloaded at install time
+All content hosted on Flathub must allow legal redistribution, and the license must be
+correctly specified in the app's appdata file. Non-redistributable files can be downloaded at install time
 using the `extra-data` source type.
 
 ### Application ID
 
-The application ID needs to be unique to the developer of the application and the convention for
-this is to be based on the reverse-DNS of the project, e.g. `org.project.Application`.
-Application IDs however do not support all the same characters as DNS such as `-` or elements
-starting with a digit. The convention for these is to replace `-` with `_` and prefix leading
-digits with `_` e.g. `org.7-zip` would turn into `org._7_zip`.
+Each application should have a unique application ID, following the standard reverse-DNS schema. See [the Flatpak documentation](https://github.com/flathub/flathub.wiki.git) for more information on this.
 
 ### Repository layout
 
-The manifest **must** be at the top level and named after the application ID with the extension
+The manifest must be at the top level and named after the application ID with the extension
 .json. All patches and data files required also go in the repository.
 
 ### Stable releases, reproducible builds
 
-At this point, Flathub is only hosting stable application releases not development snapshots.
-Therefore, the manifest **should** refer to tarballs or git tags and **must** not be the tip of a
+Flathub only hosts stable application releases, and not development snapshots.
+Manifests should therefore refer to tarballs or git tags and not the tip of a
 branch.
 
-In case you build from a git tag, please specify both the tag name and the commit id, like so:
+When building from a git tag, both the tag name and the commit id should be specified, like so:
 
 ```json
    "tag": "1.0.4",
    "commit": "cdfb19b90587bc0c44404fae30c139f9ec1cca5c"
 ```
 
-This makes the build reproducible, since a tag can otherwise change its value over time. You can
-also use only a commit, but specifying a tag name if there is one is good for readability.
+This ensures that the build is reproducible, since tag can change their values over time. A commit can also be specified without a tag, however tag names are encouraged as they better for readability.
 
 ### Branches and runtimes
 
 Flathub always builds in the flatpak branchname `"stable"` and it always passes
-`--default-branch=stable` so you don’t need to specify a branch key but if you do it must be
-`"stable"`.
+`--default-branch=stable`. This means that a branch key doesn't need to be specified. If one is specified, it should be `"stable"`.
 
-Flathub requires that you build against an sdk that is itself hosted on Flathub.
-The same goes for sdk extensions that may be required to build your application.
-The easiest way to see what runtimes are currently available is to install the flathub remote and
+Applications must be built against an SDK that is itself hosted on Flathub.
+This requirement also applies to SDK extensions that may be required in order to build an application.
+The easiest way to see which runtimes are currently available is to install the flathub remote and
 run:
 
 ```
@@ -57,22 +49,21 @@ flatpak remote-ls --runtime --show-details flathub
 
 ### Bundled Dependencies
 
-In most cases the selected runtime will not contain all of the dependencies you need so you will
-have to build and bundle them along with your application. The only thing to note is they should
-match the requirements here such as its license and also take care to check the build directory
-for unnecessary files that can be added to `cleanup` for smaller package sizes.
+
+Bundled dependencies should meet the requirements on this page, including the license requirements.
+
+Take care to check the build directory for unnecessary files. These should be added to `cleanup`, in order to ensure smaller package sizes.
 
 #### Shared Modules
 
-There are a few dependencies that are common between more than a few packages so to share the
-maintenance burden these have been collected in a repository: [flathub/shared-modules](https://github.com/flathub/shared-modules). These are intended to be used as a submodule like
+A small number of dependencies that are frequently used by applications have been collected in the [shared-modules repository](https://github.com/flathub/shared-modules), for use by applications being distributed with flathub. These can be used as a git submodule, like
 so:
 
 ```
 git submodule add https://github.com/flathub/shared-modules.git
 ```
 
-Then from within your manifest you can include the `.json` files directly:
+These can be specified from manifest `.json` files, like:
 
 ```json
 "modules": [
@@ -85,52 +76,46 @@ Then from within your manifest you can include the `.json` files directly:
 
 ### Patches
 
-It is acceptable to use patches to fix issues when necessary but they **should** all be sent
-upstream.
+It is fine to patch dependencies, but please send these upstream wherever possible!
 
 ### Desktop integration
 
-Currently flathub is focused on graphical desktop applications and not CLI/TUI applications.
-
-All applications in flathub **must** ship with appstream data, a desktop file, and an
-application icon.
+Flathub is primarily focused on graphical desktop applications and not CLI/TUI applications.
 
 #### Appstream
 
-See https://www.freedesktop.org/software/appstream/docs/index.html
+Appstream is the standard used to provide metadata about applications. Applications must provide appstream data and:
 
-- **must** pass `appstream-util validate-relax` and **should** pass
-`appstream-util validate-strict`.
+- pass `appstream-util validate-relax` and `appstream-util validate-strict`.
 
-- **must** include a `description`
+- include a `description`.
 
-- **must** include `releases` with versions and **should** contain changelogs.
+- include `releases` with versions and should include changelogs.
 
-- **should** contain OARS information: https://hughsie.github.io/oars/
+- should include [OARS information](https://hughsie.github.io/oars/), especially for games.
 
-- If not upstream’d it **must** have the `CC0-1.0` `metadata_license`.
+- if application metadata has not been provided by the upstream, license it with [Creative Commons Zero, version 1](https://creativecommons.org/choose/zero/), by stating `CC0-1.0` in `metadata_license`.
 
-#### Desktop
+For information about appstream, see [its documentation](https://www.freedesktop.org/software/appstream/docs/index.html).
 
-See https://standards.freedesktop.org/desktop-entry-spec/desktop-entry-spec-latest.html
+#### .desktop files
 
-- **must** pass `desktop-file-validate`.
+Applications must include a desktop file and pass `desktop-file-validate`.
 
-#### Icons
+See [the desktop file spec](https://standards.freedesktop.org/desktop-entry-spec/desktop-entry-spec-latest.html) for more details.
 
-- **must** contain 64x64 and 128x128 sizes for app stores.
+#### Application icons
 
-- **should** be scalable SVGs or provide high resolution PNGs
+Applications must provide application icons at 64×64px and 128×128px sizes. Application icons should either be included as scalable SVGs or high-resolution PNGs.
 
 ### Permissions
 
 The Flatpak sandbox is still a work in progress but we would still like to limit permissions
-as strictly as we can while still having functional software. See `man flatpak-metadata`
-for an overview of permissions.
+as much as possible. See `man flatpak-metadata` for an overview of permissions.
 
 #### Unrestricted permissions
 
-These are simply allowed as they are necessary for base functionality:
+The following permissions can be freely used:
 
 - `--share=network`
 - `--share=ipc`
@@ -141,9 +126,9 @@ These are simply allowed as they are necessary for base functionality:
 
 #### DBus access
 
-You **should not** grant `--socket=system-bus` or `--socket=session-bus` unless it is a
-development tool. Use the `--log-session-bus` and `--log-system-bus` flags to `flatpak run`
-to track down usage.
+Applications should not grant `--socket=system-bus` or `--socket=session-bus`, unless they are
+development tools. The `--log-session-bus` and `--log-system-bus` flags can be used with `flatpak run`
+in order to track down usage.
 
 ##### Ownership
 
@@ -156,14 +141,16 @@ Talk permissions are largely unrestricted but always try to use the minimum subs
 
 #### Filesystem access
 
-Ideally software uses the [Portals](https://github.com/flatpak/flatpak/wiki/Portals) for
-file choosers but it is often necessary to grant further access which is acceptable but should be limited. Some further recommendations:
+Applications should ideally use [Portals](https://github.com/flatpak/flatpak/wiki/Portals) for
+file access. However, it is often necessary to grant further access. This is acceptable but should be limited as much as possible.
 
-- If you need access to an XDG directory use the variables such as `xdg-music` or `xdg-run/foo`. (see `man flatpak-metadata`)
+Additional recommendations:
+
+- For access to XDG directories, variables such as `xdg-music` and `xdg-run/foo` are recommended (see `man flatpak-metadata`).
 
 - Always append `:ro` if write access is not needed.
 
-- If an application hardcodes a path in `$HOME` *and* you don’t grant `home` access you can
+- If an application hardcodes a path in `$HOME` and you don’t grant `home` access you can
 use `--persist` and it will map the `$HOME` directory to your private directory e.g.
 `--persist=.mozilla`. If the application takes args to set config/data dirs then use them.
 
@@ -175,7 +162,7 @@ create a wrapper script that sets it to `$XDG_CACHE_HOME`.
 
 #### Device access
 
-While not ideal you can use `--device=all` for accessing devices like controllers.
+While not ideal, `--device=all` can be used to access devices like controllers.
 
 ## Review process
 
@@ -198,4 +185,4 @@ Note this script does require installing `gh` via `npm` and does require some co
 
 ## Maintainance
 
-Here are some documentation on how to maintain your application once it is accepted into flathub: [[App Maintenance]]
+Additional [guidelines on how to maintain applications that are included in Flathub]([[App Maintenance]]) are available.
