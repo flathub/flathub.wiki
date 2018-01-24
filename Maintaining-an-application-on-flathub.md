@@ -20,7 +20,7 @@ This is a great way to do updates, you do an update locally and tests that it wo
 
 Flathub has builders for i386, x86-64, arm and aarch64, and by default all applications build on all these. However, for various reasons your application may not work on a specific architecture. You can then create a file called `flathub.json` in your repository which can control this. For example, here are two samples:
    
-Don't build on arm:
+Don’t build on arm:
 
     {
       "skip-arches": ["arm"]
@@ -34,4 +34,4 @@ Only build on x86-64:
 
 ## Getting Help
 
-If anything is not working or there is some behaviour you don't understand, come to the #flatpak channel on freenode where most of the time there are flathub admins available that can help you.
+If anything is not working or there is some behaviour you don’t understand, come to the #flatpak channel on freenode where most of the time there are flathub admins available that can help you.
