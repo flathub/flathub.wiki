@@ -22,7 +22,7 @@ App submissions are extremely welcome and the process is straightforward. Before
 
 Flathub is managed through a Github project, and app submissions take place as pull requests. To submit an app:
 
-1. Fork the flathub repository on Github
+1. Fork the [flathub repository on Github](https://github.com/flathub/flathub)
 2. Clone the fork:
     `git clone --branch=new-pr git@github.com:your_github_username/flathub.git`
 3. Create a new branch with your app’s name:
