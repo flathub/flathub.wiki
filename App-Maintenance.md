@@ -1,4 +1,4 @@
-This is a guide in how to maintain your application once it is on flathub. It assumes your application is already on flathub, and that you have access rights to its repository. If this is not true, please read the [[Submission-Guidelines]] and [[Review-Guidelines]] first.
+This is a guide in how to maintain your application once it is on flathub. It assumes your application is already on flathub, and that you have access rights to its repository. If this is not true, please read the [[app submission]] page first.
 
 ## The repository
 
