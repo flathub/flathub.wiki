@@ -1,6 +1,6 @@
 # App Requirements
 
-The goal of these guidelines is to ensure that the applications hosted on Flathub are safe to use
+The goal of these requirements is to ensure that the applications hosted on Flathub are safe to use
 and integrate well in the desktop experience.
 
 If you have any further questions please join `#flatpak` on ircs://chat.freenode.net
