@@ -55,7 +55,7 @@ also use only a commit, but specifying a tag name if there is one is good for re
 ### Branches and runtimes
 
 Flathub always builds in the flatpak branchname `"stable"` and it always passes
-`--default-branch=stable` so you don't need to specify a branch key but if you do it must be
+`--default-branch=stable` so you don’t need to specify a branch key but if you do it must be
 `"stable"`.
 
 Flathub requires that you build against an sdk that is itself hosted on Flathub.
@@ -120,7 +120,7 @@ See https://www.freedesktop.org/software/appstream/docs/index.html
 
 - **should** contain OARS information: https://hughsie.github.io/oars/
 
-- If not upstream'd it **must** have the `CC0-1.0` `metadata_license`.
+- If not upstream’d it **must** have the `CC0-1.0` `metadata_license`.
 
 #### Desktop
 
@@ -175,7 +175,7 @@ file choosers but it is often necessary to grant further access which is accepta
 
 - Always append `:ro` if write access is not needed.
 
-- If an application hardcodes a path in `$HOME` *and* you don't grant `home` access you can
+- If an application hardcodes a path in `$HOME` *and* you don’t grant `home` access you can
 use `--persist` and it will map the `$HOME` directory to your private directory e.g.
 `--persist=.mozilla`. If the application takes args to set config/data dirs then use them.
 
@@ -191,7 +191,7 @@ While not ideal you can use `--device=all` for accessing devices like controller
 
 ## Review process
 
-All reviews happen via comments on PR's. We also have [labels](https://github.com/flathub/flathub/labels) to make note the status of a PR which is useful when no actions have happened over a long period.
+All reviews happen via comments on PR’s. We also have [labels](https://github.com/flathub/flathub/labels) to make note the status of a PR which is useful when no actions have happened over a long period.
 
 ### Post-review
 
