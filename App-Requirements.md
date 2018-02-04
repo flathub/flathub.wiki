@@ -162,4 +162,4 @@ create a wrapper script that sets it to `$XDG_CACHE_HOME`.
 
 #### Device access
 
-While not ideal, `--device=all` can be used to access devices like controllers.
+While not ideal, `--device=all` can be used to access devices like controllers or webcams.
