@@ -11,7 +11,7 @@ using the `extra-data` source type.
 
 ### Application ID
 
-Each application should have a unique application ID, following the standard reverse-DNS schema. See [the Flatpak documentation](https://github.com/flathub/flathub.wiki.git) for more information on this.
+Each application should have a unique application ID, following the standard reverse-DNS schema. See [the Flatpak documentation](http://docs.flatpak.org/en/latest/introduction.html#identifiers) for more information on this.
 
 ### Repository layout
 
