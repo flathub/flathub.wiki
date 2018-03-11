@@ -90,7 +90,7 @@ Appstream is the standard used to provide metadata about applications. Applicati
 
 - include a `description`.
 
-- include `releases` with versions and include changelogs.
+- include `releases` with versions and ideally changelogs.
 
 - include [OARS information](https://hughsie.github.io/oars/), especially for games.
 
