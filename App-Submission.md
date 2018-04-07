@@ -4,7 +4,7 @@ This guide is for anyone who wants to publish a desktop app on Flathub. It is pr
 
 Flathub is a centralized repository of Flatpak apps. It provides a single point of entry for distributing apps on the most popular Linux distributions. It has a growing number of users, with some Linux distributions enabling it by default, and simple setup steps for those that don’t.
 
-Once an app is included in Flathub, it can be easily installed by users who have subscribed to it, either using a graphical software center or the flatpak command line. It is also possible to provide a link that will open the app in a software center.
+Once an app is included in Flathub, it can be easily installed by users, either using a graphical software center or the flatpak command line. It is also possible to provide a link that will open the app in a software center.
 
 Flathub also provides a means for app updates to be distributed to users—once an app is included, its developers can make new releases which will be automatically distributed to users.
 
