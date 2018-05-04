@@ -2,7 +2,7 @@ YAML is a very flexible language so to make it easier for everybody involved the
 
 - 2 spaces for indentation
 
-- Insert whitespace between modules
+- Insert newlines between modules
 
 ```yaml
 modules:
