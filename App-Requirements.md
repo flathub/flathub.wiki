@@ -33,6 +33,8 @@ When building from a git tag, both the tag name and the commit id should be spec
 
 This ensures that the build is reproducible, since tag can change their values over time. A commit can also be specified without a tag, however tag names are encouraged as they better for readability.
 
+Accessing the network is not allowed during the build process, to download extra files, everything that an app requires must be included within the manifest. There is a [community provided set of tools](https://github.com/flatpak/flatpak-builder-tools) to make this easier for some projects (such as npm) that would traditionally want to access the network.
+
 ### Branches and runtimes
 
 Flathub always builds in the flatpak branchname `"stable"` and it always passes
@@ -92,7 +94,7 @@ Appstream is the standard used to provide metadata about applications. Applicati
 
 - include `releases` with versions and ideally changelogs.
 
-- include [OARS information](https://hughsie.github.io/oars/), especially for games.
+- include [OARS information](https://hughsie.github.io/oars/).
 
 - if application metadata has not been provided by the upstream, license it with [Creative Commons Zero, version 1](https://creativecommons.org/choose/zero/), by stating `CC0-1.0` in `metadata_license`.
 
@@ -106,7 +108,7 @@ See [the desktop file spec](https://standards.freedesktop.org/desktop-entry-spec
 
 #### Application icons
 
-Applications must provide application icons at 64×64px and 128×128px sizes. Application icons should either be included as scalable SVGs or high-resolution PNGs.
+Applications must provide application icons in at least 64×64px and 128×128px sizes. Application icons should either be included as scalable SVGs or high-resolution PNGs.
 
 ### Permissions
 
