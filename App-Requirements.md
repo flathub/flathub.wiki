@@ -122,6 +122,7 @@ The following permissions can be freely used:
 - `--share=network`
 - `--share=ipc`
 - `--socket=x11`
+- `--socket=fallback-x11`
 - `--socket=wayland`
 - `--socket=pulseaudio`
 - `--device=dri`
