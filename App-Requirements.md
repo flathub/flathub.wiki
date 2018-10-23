@@ -160,8 +160,8 @@ use `--persist` and it will map the `$HOME` directory to your private directory 
 - Do not attempt to retain configs from non-flatpak installations. While possible it is
 recommended that flatpak installs stay self-contained.
 
-- If an application uses `$TMPDIR` to contain lock files or shared files with other process
-create a wrapper script that sets it to `$XDG_CACHE_HOME`.
+- If an application uses `$TMPDIR` to contain lock files it may make sense to set it to `/var/tmp` or if
+shared it shares those files outside the process you may need to create a wrapper script that sets it to `$XDG_CACHE_HOME`.
 
 #### Device access
 
