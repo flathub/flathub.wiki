@@ -46,6 +46,8 @@ There may come a point where an application is no longer maintained. In order to
 }
 ```
 
+Please also try and contact a flathub admin to archive the repo such either via pinging them in issues, IRC, or emailing flathub-admins@lists.freedesktop.org
+
 ## Getting Help
 
-If anything is not working or there is some behaviour you don’t understand, come to the `#flatpak` channel on Freenode where most of the time there are Flathub admins available that can help you.
+If anything is not working or there is some behavior you don’t understand, come to the `#flatpak` channel on Freenode where most of the time there are Flathub admins available that can help you.
