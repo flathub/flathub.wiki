@@ -22,15 +22,29 @@ Flathub has builders for `i386`, `x86_64`, `arm` and `aarch64`, and by default a
    
 Don’t build on `arm`:
 
-    {
-      "skip-arches": ["arm"]
-    }
+```json
+{
+  "skip-arches": ["arm"]
+}
+```
 
 Only build on `x86_64`:
 
-    {
-      "only-arches": ["x86_64"]
-    }
+```json
+{
+  "only-arches": ["x86_64"]
+}
+```
+
+## End of life
+
+There may come a point where an application is no longer maintained. In order to inform users at update or install time that it will no longer get updates you can create a `flathub.json` file with these contents:
+
+```json
+{
+  "end-of-life": "This application is no longer maintained because..."
+}
+```
 
 ## Getting Help
 
