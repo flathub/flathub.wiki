@@ -46,7 +46,7 @@ There may come a point where an application is no longer maintained. In order to
 }
 ```
 
-Please also try and contact a flathub admin to archive the repo such either via pinging them in issues, IRC, or emailing flathub-admins@lists.freedesktop.org
+Please also try and contact a flathub admin to archive the repo by either via pinging them in issues, IRC, or emailing flathub-admins@lists.freedesktop.org
 
 ## Getting Help
 
