@@ -77,13 +77,9 @@ We can use this to link to other instances using a different ID, especially if t
 </provides>
 ```
 
-### Icons
+### Icons and categories
 
-Unless we aren’t allowed to distribute them (as is the case with apps having to use `extra-data`), they should be pulled from the desktop file supplied in [#Launchable](#Launchable).
-
-### Categories
-
-As [#Icons](#Icons), they should be pulled from the desktop file, unless we want to override them (even though then it might be a better idea to patch the desktop file itself).
+They should be pulled from the desktop file, unless we want to override them (even though then it might be a better idea to patch the desktop file itself).
 
 ### OARS information
 
