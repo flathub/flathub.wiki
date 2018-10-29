@@ -79,7 +79,7 @@ Basically describes how to launch this software. If a desktop file is linked, `a
 
 ### Provides
 
-We can use this to link to other instances using a different ID, whether the app was renamed, but especially if there are distributions using the old naming scheme out there (_cough_ Fedora _cough_). It also prevents ODRS reviews to be “lost” on a rename.
+We can use this to link to other instances using a different ID, whether the app was renamed, but especially if there are distributions using the old naming scheme out there. It also prevents ODRS reviews to be “lost” on a rename.
 
 ```xml
 <provides>
@@ -93,7 +93,7 @@ They should be pulled from the desktop file, unless we want to override them (ev
 
 ### OARS information
 
-If it only consists of `none` values, it’s safe to shorten it to just:
+Use the [OARS website](https://hughsie.github.io/oars/generate.html) to generate these. If it only consists of `none` values, it’s safe to shorten it to just:
 
 ```xml
 <content_rating type="oars-1.1"/>`
