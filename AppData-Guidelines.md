@@ -4,6 +4,16 @@ These aren’t necessarily _requirements_, those are covered in [[App-Requiremen
 
 Note: these guidelines are curated for Flatpak use-cases, they don’t cover anything else. Don’t forget to consult the [official documentation](https://www.freedesktop.org/software/appstream/docs/chap-Metadata.html) for more in-depth info.
 
+### Making sure `appstream-util` is up-to-date
+
+Depening on your distribution, it might be a good idea to use the `appstream-util` from the Sdk instead, to get an updated one. You can do so easily with a simple:
+
+```
+$ flatpak run --filesystem=host --share=network org.freedesktop.Sdk//18.08
+sh-4.4$ appstream-util --version
+Version:	0.7.13
+```
+
 ### Uprading
 
 If you already have an AppData file, it’s a good idea to run it through `appstream-util upgrade`, which does some automatic fixes.
