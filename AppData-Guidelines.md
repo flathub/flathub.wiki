@@ -6,7 +6,7 @@ Note: these guidelines are curated for Flatpak use-cases, they don’t cover any
 
 ### Making sure `appstream-util` is up-to-date
 
-Depening on your distribution, it might be a good idea to use the `appstream-util` from the Sdk instead, to get an updated one. You can do so easily with a simple:
+Depening on your distribution, it might be a good idea to use the `appstream-util` from the SDK instead, to get an updated one. You can do so easily with a simple:
 
 ```
 $ flatpak run --filesystem=host --share=network org.freedesktop.Sdk//18.08
@@ -18,7 +18,7 @@ Version:	0.7.13
 
 If you already have an AppData file, it’s a good idea to run it through `appstream-util upgrade`, which does some automatic fixes.
 
-Although for some reason it uses `<component type="desktop">`, whereas the correct (new) type is `"desktop-application"`.
+Although for some reason it still uses `<component type="desktop">`, whereas the correct (new) type is `"desktop-application"`.
 
 ### Header
 
@@ -79,7 +79,7 @@ Basically describes how to launch this software. If a desktop file is linked, `a
 
 ### Provides
 
-We can use this to link to other instances using a different ID, especially if there are distributions using the old naming scheme out there (_cough_ Fedora _cough_).
+We can use this to link to other instances using a different ID, whether the app was renamed, but especially if there are distributions using the old naming scheme out there (_cough_ Fedora _cough_). It also prevents ODRS reviews to be “lost” on a rename.
 
 ```xml
 <provides>
