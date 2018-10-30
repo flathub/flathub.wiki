@@ -93,10 +93,10 @@ They should be pulled from the desktop file, unless we want to override them (ev
 
 ### OARS information
 
-Use the [OARS website](https://hughsie.github.io/oars/generate.html) to generate these. If it only consists of `none` values, it’s safe to shorten it to just:
+Use the [OARS website](https://hughsie.github.io/oars/generate.html) to generate these. The old generator also included all the `none`-value entries—it no longer does this, you can safely remove them. If it only consists of `none` values, it’s safe to shorten it to just:
 
 ```xml
-<content_rating type="oars-1.1"/>`
+<content_rating type="oars-1.1" />
 ```
 
 ### Kudos
