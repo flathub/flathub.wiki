@@ -18,7 +18,7 @@ Version:	0.7.13
 
 If you already have an AppData file, it’s a good idea to run it through `appstream-util upgrade`, which does some automatic fixes.
 
-Although for some reason it still uses `<component type="desktop">`, whereas the correct (new) type is `"desktop-application"`.
+Although for backwards compatibility with RHEL 7 it uses `<component type="desktop">`, whereas the correct (new) type is `"desktop-application"`.
 
 ### Header
 
