@@ -81,6 +81,8 @@ Basically describes how to launch this software. If a desktop file is linked, `a
 
 We can use this to link to other instances using a different ID, whether the app was renamed, but especially if there are distributions using the old naming scheme out there. It also prevents ODRS reviews to be “lost” on a rename.
 
+Note that the old desktop file name is automatically added if we use `rename-desktop-file` in the Flatpak manifest.
+
 ```xml
 <provides>
   <id>qtdemo.desktop</id>
