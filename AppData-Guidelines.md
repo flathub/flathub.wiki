@@ -14,6 +14,12 @@ sh-4.4$ appstream-util --version
 Version:	0.7.13
 ```
 
+### Path and filename
+
+Place the AppData file into `/app/share/metainfo/`, name it `%{id}.appdata.xml`, where `%{id}` is the [#ID](https://github.com/flathub/flathub/wiki/AppData-Guidelines#id).
+
+The old path is `/app/share/appdata/`—you needn’t fix this, it’ll work, but bonus points if you do.
+
 ### Upgrading
 
 If you already have an AppData file, it’s a good idea to run it through `appstream-util upgrade`, which does some automatic fixes.
@@ -115,3 +121,7 @@ Currently GNOME Software specific, they act as a kind of “awesomeness score”
 Note: for some of these, e.g. the above-mentioned, adding them manually is the only way to get them. But beware:
 
 > Although, please bear in mind any application that is found cheating, i.e. adding kudos artificially will have **all** the kudos manually removed with a blacklist rule in the AppStream builder.
+
+### Content
+
+For the quick guidelines for the actual content (descriptions, screeshots), see the Appstream [docs](https://www.freedesktop.org/software/appstream/docs/chap-Quickstart.html).
