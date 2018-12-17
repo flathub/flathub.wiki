@@ -20,7 +20,7 @@ If you are responsible for a proprietary app that you would like to distribute t
 
 App submissions are extremely welcome and the process is straightforward. Before submitting an app for inclusion on Flathub, please follow the [[app requirements]] to ensure that it is technically and legally compatible with the Flathub service. Once this has been done, you can submit the app for inclusion.
 
-Flathub is managed through a Github project, and app submissions take place as pull requests. To submit an app:
+Flathub is managed through a GitHub project, and app submissions take place as pull requests. To submit an app:
 
 1. Fork the [Flathub repository on GitHub](https://github.com/flathub/flathub)
 2. Clone the fork:
@@ -31,7 +31,7 @@ Flathub is managed through a Github project, and app submissions take place as p
 5. Open a pull request against  the `new-pr` branch on Github
 6. Your pull request will then be reviewed by the Flathub admins
 
-Once your pull request has been approved, a new repository will be created for your application, containing your app’s flatpak manifest. You will have write access for the repository. The Flathub service then uses the manifest from your repository to continuously build and distribute your application on every commit.
+Once your pull request has been approved, a new repository will be created for your application, containing your app’s Flatpak manifest. You will have write access for the repository. The Flathub service then uses the manifest from your repository to continuously build and distribute your application on every commit.
 
 ## Someone else has put my app on Flathub—what do I do?
 
