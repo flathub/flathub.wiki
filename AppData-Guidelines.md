@@ -14,10 +14,6 @@ sh-4.4$ appstream-util --version
 Version:	0.7.13
 ```
 
-### Checking the generated output
-
-Once an app has been built, you can look for the `/app/share/app-info/xmls/<app-id>.xml.gz` archive, inside which is an XML file with all the info about the app combined into one file.
-
 ### Path and filename
 
 Place the AppData file into `/app/share/metainfo/`, name it `%{id}.appdata.xml`, where `%{id}` is the [#ID](#id).
@@ -133,3 +129,7 @@ Note: for some of these, e.g. the above-mentioned, adding them manually is the o
 ### Content
 
 For the quick guidelines for the actual content (descriptions, screeshots), see the Appstream [docs](https://www.freedesktop.org/software/appstream/docs/chap-Quickstart.html).
+
+### Checking the generated output
+
+Once an app has been built, you can look for the `/app/share/app-info/xmls/<app-id>.xml.gz` archive, inside which is an XML file with all the info about the app combined into one file.
