@@ -20,7 +20,7 @@ Once an app has been built, you can look for the `/app/share/app-info/xmls/<app-
 
 ### Path and filename
 
-Place the AppData file into `/app/share/metainfo/`, name it `%{id}.appdata.xml`, where `%{id}` is the [#ID](https://github.com/flathub/flathub/wiki/AppData-Guidelines#id).
+Place the AppData file into `/app/share/metainfo/`, name it `%{id}.appdata.xml`, where `%{id}` is the [#ID](#id).
 
 The old path is `/app/share/appdata/`—you needn’t fix this, it’ll work, but bonus points if you do.
 
@@ -79,7 +79,7 @@ Please note that the `appstream-builder` expects the path to be standard:
 
 If it’s somewhere different (Qt apps often name the directory ‘locale’ and not ‘translations’), you can work that around by moving/symlinking it into the proper place.
 
-To see if it was detected correctly, check the [generated output](https://github.com/flathub/flathub/wiki/AppData-Guidelines#checking-the-generated-output).
+To see if it was detected correctly, check the [generated output](#checking-the-generated-output).
 
 ### Launchable
 
@@ -117,7 +117,7 @@ Use the [OARS website](https://hughsie.github.io/oars/generate.html) to generate
 
 ### Kudos
 
-Currently GNOME Software specific, they act as a kind of “awesomeness score” for you app. Many of them get added automatically by `appstream-builder`, you can check which in the [generated output](https://github.com/flathub/flathub/wiki/AppData-Guidelines#checking-the-generated-output). If you feel like you’re [missing some](https://gitlab.gnome.org/GNOME/gnome-software/blob/master/doc/kudos.md) which your software deserves, you can add them manually:
+Currently GNOME Software specific, they act as a kind of “awesomeness score” for you app. Many of them get added automatically by `appstream-builder`, you can check which in the [generated output](#checking-the-generated-output). If you feel like you’re [missing some](https://gitlab.gnome.org/GNOME/gnome-software/blob/master/doc/kudos.md) which your software deserves, you can add them manually:
 
 ```xml
 <kudos>
