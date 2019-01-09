@@ -103,7 +103,9 @@ Note that the old desktop file name is automatically added if we use `rename-des
 
 ### Icons and categories
 
-They should be pulled from the desktop file, unless we want to override them (even though then it might be a better idea to patch the desktop file itself).
+If there’s a `type="desktop-id"` [#Launchable](#Launchable), they get pulled from it.
+
+Don’t set them in the AppData unless you want to override them (even though then it might be a better idea to patch the desktop file itself). 
 
 ### OARS information
 
