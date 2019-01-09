@@ -59,21 +59,21 @@ Note: when omitting the `.desktop` part, you have to add a `type="desktop-id"` [
 
 ### Translations
 
-In order for software centers to detect the available translations, you have to include a `<translation/>` tag. You also need to supply a name, which you can find out easily, e.g.:
- * for `gettext`:
-   * from the prefix of the `.mo` files, e.g. `gnome-builder.mo`, you’ll find these under `/app/share/locale/**/`
-   * from the `.po` files in the project source code
- * for `qt`:
-   * from the prefix of the `.qm` files, e.g. `qtdemo.en_US.qm`, which you can usually find in `/app/share/<app-name>/**/`
+Appstream provides translation information, so that software centers can inform users if the app is translated into their language. If the app uses Mozilla `.xpi` or Google `.pak` files for translation, the translation info is populated automatically. If the app uses gettext `.mo` or Qt `.qm` files, you’ll need to provide the prefix of these files.
 
-But generally they match the repository/tarball name of the project.
+Please note that the `appstream-builder` expects the path to be standard:
 
-You can specify this tag multiple times if needed.
+ * for gettext it’s `share/locale/<lang>/<prefix>.mo`
+ * for Qt it’s `share/<prefix>/translations/<prefix>_<lang>.qm`
+
+If it’s somewhere different (Qt apps often name the directory ‘locale’ and not ‘translations’), you can work that around by moving/symlinking it into the proper place.
 
 ```xml
 <translation type="gettext">gnome-builder</translation>
 <translation type="qt">qtdemo</translation>
 ```
+
+You can specify this tag multiple times if needed.
 
 ### Launchable
 
