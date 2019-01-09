@@ -14,6 +14,10 @@ sh-4.4$ appstream-util --version
 Version:	0.7.13
 ```
 
+### Checking the generated output
+
+Once an app has been built, you can look for the `/app/share/app-info/xmls/<app-id>.xml.gz` archive, inside which is an XML file with all the info about the app combined into one file.
+
 ### Path and filename
 
 Place the AppData file into `/app/share/metainfo/`, name it `%{id}.appdata.xml`, where `%{id}` is the [#ID](https://github.com/flathub/flathub/wiki/AppData-Guidelines#id).
@@ -75,6 +79,8 @@ If it’s somewhere different (Qt apps often name the directory ‘locale’ and
 
 You can specify this tag multiple times if needed.
 
+To see if it was detected correctly, check the [generated output](https://github.com/flathub/flathub/wiki/AppData-Guidelines#checking-the-generated-output).
+
 ### Launchable
 
 Basically describes how to launch this software. If a desktop file is linked, `appstream-glib` will pull data from it, namely categories and icons.
@@ -109,7 +115,7 @@ Use the [OARS website](https://hughsie.github.io/oars/generate.html) to generate
 
 ### Kudos
 
-Currently GNOME Software specific, they act as a kind of “awesomeness score” for you app. Many of them get added automatically by `appstream-glib`, you can check which in `/app/share/app-info/xmls/<app-id>.xml.gz`. If you feel like you’re [missing some](https://gitlab.gnome.org/GNOME/gnome-software/blob/master/doc/kudos.md) which your software deserves, you can add them manually:
+Currently GNOME Software specific, they act as a kind of “awesomeness score” for you app. Many of them get added automatically by `appstream-builder`, you can check which in the [generated output](https://github.com/flathub/flathub/wiki/AppData-Guidelines#checking-the-generated-output). If you feel like you’re [missing some](https://gitlab.gnome.org/GNOME/gnome-software/blob/master/doc/kudos.md) which your software deserves, you can add them manually:
 
 ```xml
 <kudos>
