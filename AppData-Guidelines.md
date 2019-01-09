@@ -73,7 +73,7 @@ Please note that the `appstream-builder` expects the path to be standard:
  * for gettext it’s `share/locale/<lang>/<prefix>.mo`
  * for Qt it’s `share/<prefix>/translations/<prefix>_<lang>.qm`
 
-If it’s somewhere different (Qt apps often name the directory ‘locale’ and not ‘translations’), you can work that around by moving/symlinking it into the proper place.
+If it’s somewhere different (Qt apps often name the directory “locale” and not “translations”), you can work that around by moving/symlinking it into the proper place.
 
 To see if it was detected correctly, check the [generated output](#checking-the-generated-output).
 
