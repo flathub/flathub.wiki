@@ -63,14 +63,7 @@ Note: when omitting the `.desktop` part, you have to add a `type="desktop-id"` [
 
 ### Translations
 
-Appstream provides translation information, so that software centers can inform users if the app is translated into their language. If the app uses Mozilla `.xpi` or Google `.pak` files for translation, the translation info is populated automatically. If the app uses gettext `.mo` or Qt `.qm` files, you’ll need to provide the prefix of these files.
-
-Please note that the `appstream-builder` expects the path to be standard:
-
- * for gettext it’s `share/locale/<lang>/<prefix>.mo`
- * for Qt it’s `share/<prefix>/translations/<prefix>_<lang>.qm`
-
-If it’s somewhere different (Qt apps often name the directory ‘locale’ and not ‘translations’), you can work that around by moving/symlinking it into the proper place.
+Appstream provides translation information, so that software centers can inform users if the app is translated into their language. If the app uses Mozilla `.xpi` or Google `.pak` files for translation, the translation info is populated automatically. If the app uses gettext `.mo` or Qt `.qm` files, you’ll need to provide the prefix of these files with a `<translation/>` tag:
 
 ```xml
 <translation type="gettext">gnome-builder</translation>
@@ -78,6 +71,13 @@ If it’s somewhere different (Qt apps often name the directory ‘locale’ and
 ```
 
 You can specify this tag multiple times if needed.
+
+Please note that the `appstream-builder` expects the path to be standard:
+
+ * for gettext it’s `share/locale/<lang>/<prefix>.mo`
+ * for Qt it’s `share/<prefix>/translations/<prefix>_<lang>.qm`
+
+If it’s somewhere different (Qt apps often name the directory ‘locale’ and not ‘translations’), you can work that around by moving/symlinking it into the proper place.
 
 To see if it was detected correctly, check the [generated output](https://github.com/flathub/flathub/wiki/AppData-Guidelines#checking-the-generated-output).
 
