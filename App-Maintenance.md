@@ -2,17 +2,17 @@ This is a guide in how to maintain your application once it is on Flathub. It as
 
 ## The repository
 
-The build information for each application on Flathub is stored in a repository on GitHub in the Flathub organization. For example, the Blender one is here: https://github.com/flathub/org.blender.Blender. On the `master` branch of this repository the primary build version of the app is stored. You are free to use the other branches however you see fit.
+The build information for each application on Flathub is stored in a repository on GitHub in the Flathub organization. For example, the Blender one is here: https://github.com/flathub/org.blender.Blender. On the `master` branch of this repository the primary build version of the app is stored. The `beta` branch is built into the beta repository (if you want to use that). Branches named `branch/XXX` are special cases used for things that have specific flatpak branch names such as extensions. Other branch names are free to use however you see fit.
 
 ## Buildbot
 
-There is a Buildbot instance running on https://flathub.org/builds, which monitors the GitHub repositories. Each time that `master` branch changes it queues a build of the application, and if the build succeeds on all the architectures, then it is automatically signed and imported into the Flathub Flatpak repo and will be available to your users.
+There is a Buildbot instance running on https://flathub.org/builds, which monitors the GitHub repositories. Each time that `master` or `beta` branch changes it queues a build of the application, and if the build succeeds on all the architectures, then a test repository is generated where you can download and test the build. The build is  published (i.e. signed and imported) into the Flathub Flatpak repo manually (via the web ui) or automatically after 24 hours (by default), and the build will be available to your users.
 
-You can track your build status and follow the build logs for current and historic builds on the Buildbot instance website.
+You can track your build status, follow the build log for current and historic builds, start builds or publishe build on the Buildbot instance website. 
 
 ## Test builds and pull requests
 
-Buildbot also monitors the comments on any pull requests in your repository, and if they include the magic phrase `bot, build` (by a repo collaborator or owner) then it will start a test build. Test builds are similar to regular builds, except the results are thrown away instead of being imported into the Flathub repo.
+Buildbot also monitors the comments on any pull requests in your repository, and if they include the magic phrase `bot, build` (by a repo collaborator or owner) then it will start a test build. Test builds are similar to regular builds, except the results will never be publishe into the Flathub repo. You can however install the app from the test repo, where it will be available for 5 days or until you delete it.
 
 This is a great way to do updates, you do an update locally and tests that it works. Then you can make a pull request against master to verify that it builds on all architectures before you merge it.
 
@@ -47,6 +47,16 @@ There may come a point where an application is no longer maintained. In order to
 ```
 
 Please also try and contact a flathub admin to archive the repo by either via pinging them in issues, IRC, or emailing flathub-admins@lists.freedesktop.org
+
+## Automatic publishing delay
+
+The default is to publish successfully built (non-test) builds after 24 hours. If you want to do this more often you can create a `flathub.json` file with these contents:
+
+```json
+{
+  "publish-delay-hours": 3
+}
+```
 
 ## Getting Help
 
