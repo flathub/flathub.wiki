@@ -82,7 +82,7 @@ To see if it was detected correctly, check the [generated output](#checking-the-
 Basically describes how to launch this software. If a desktop file is linked, `appstream-builder` will pull data from it, namely categories and icons.
 
 ```xml
-<launchable type="desktop-id">mscore.desktop</launchable>
+<launchable type="desktop-id">qtdemo.desktop</launchable>
 ```
 
 ### Provides
