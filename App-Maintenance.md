@@ -50,11 +50,11 @@ Please also try and contact a flathub admin to archive the repo by either via pi
 
 ## Automatic publishing delay
 
-The default is to publish successfully built (non-test) builds after 24 hours. If you want to do this more often you can create a `flathub.json` file with these contents:
+The default is to publish successfully built (non-test) builds after 3 hours. If you want to do this more often you can create a `flathub.json` file with these contents:
 
 ```json
 {
-  "publish-delay-hours": 3
+  "publish-delay-hours": 2
 }
 ```
 
