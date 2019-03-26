@@ -31,7 +31,7 @@ When building from a git tag, both the tag name and the commit id should be spec
    "commit": "cdfb19b90587bc0c44404fae30c139f9ec1cca5c"
 ```
 
-This ensures that the build is reproducible, since tag can change their values over time. A commit can also be specified without a tag, however tag names are encouraged as they better for readability.
+This ensures that the build is reproducible, since tag can change their values over time. A commit can also be specified without a tag, however tag names are encouraged as they are better for readability.
 
 Accessing the network is not allowed during the build process, to download extra files, everything that an app requires must be included within the manifest. There is a [community provided set of tools](https://github.com/flatpak/flatpak-builder-tools) to make this easier for some projects (such as npm) that would traditionally want to access the network.
 
