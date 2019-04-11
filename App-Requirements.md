@@ -90,7 +90,7 @@ Appstream is the standard used to provide metadata about applications. Applicati
 
 - pass `appstream-util validate-relax` (bonus points for `validate` or `validate-strict`).
 
-- include a `description`.
+- include a `description` with content wrapped in <p>
 
 - include `releases` with versions and ideally changelogs.
 
@@ -108,7 +108,7 @@ See [the desktop file spec](https://standards.freedesktop.org/desktop-entry-spec
 
 #### Application icons
 
-Applications must provide application icons in at least 64×64px and 128×128px sizes. Application icons should either be included as scalable SVGs or high-resolution PNGs.
+Applications must provide application icons in at least 64×64px and 128×128px sizes. Application icons should either be included as scalable SVGs or high-resolution PNGs. "stock icons" are not supported
 
 ### Permissions
 
