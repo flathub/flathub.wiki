@@ -130,6 +130,9 @@ Note: for some of these, e.g. the above-mentioned, adding them manually is the o
 
 For the quick guidelines for the actual content (descriptions, screeshots), see the Appstream [docs](https://www.freedesktop.org/software/appstream/docs/chap-Quickstart.html).
 
+### Licence
+All appdata must contain a valid SPDX licence. However there isn't an [SPDX licence](https://spdx.org/licenses/) for proprietary software. By convention you should use `LicenseRef-proprietary` in this case. 
+
 ### Checking the generated output
 
 Once an app has been built, you can look for the `/app/share/app-info/xmls/<app-id>.xml.gz` archive, inside which is an XML file with all the info about the app combined into one file.
