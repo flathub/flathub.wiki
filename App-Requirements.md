@@ -86,17 +86,7 @@ Flathub is primarily focused on graphical desktop applications and not CLI/TUI a
 
 #### Appstream
 
-Appstream is the standard used to provide metadata about applications. Applications must provide appstream data and:
-
-- pass `flatpak run org.freedesktop.appstream-glib validate` (bonus points `validate-strict`).
-
-- include a `description` with content wrapped in `<p>`
-
-- include `releases` with versions and ideally changelogs.
-
-- include [OARS information](https://hughsie.github.io/oars/).
-
-- if application metadata has not been provided by the upstream, license it with [Creative Commons Zero, version 1](https://creativecommons.org/choose/zero/), by stating `CC0-1.0` in `metadata_license`.
+Appstream is the standard used to provide metadata about applications. Applications must provide appstream data and  pass `flatpak run org.freedesktop.appstream-glib validate`. If application metadata has not been provided by the upstream, it should be licensed with [Creative Commons Zero, version 1](https://creativecommons.org/choose/zero/), by stating `CC0-1.0` in `metadata_license`.
 
 In [[AppData-Guidelines]] you'll find tips/best practices to help you get your AppData up to spec. For information about appstream, see [its documentation](https://www.freedesktop.org/software/appstream/docs/index.html).
 
