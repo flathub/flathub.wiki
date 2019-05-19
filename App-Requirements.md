@@ -88,7 +88,7 @@ Flathub is primarily focused on graphical desktop applications and not CLI/TUI a
 
 Appstream is the standard used to provide metadata about applications. Applications must provide appstream data and:
 
-- pass `appstream-util validate-relax` (bonus points for `validate` or `validate-strict`).
+- pass `flatpak run org.freedesktop.appstream-glib validate` (bonus points `validate-strict`).
 
 - include a `description` with content wrapped in `<p>`
 
