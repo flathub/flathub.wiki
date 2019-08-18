@@ -4,14 +4,14 @@ These aren’t necessarily _requirements_, those are covered in [[App-Requiremen
 
 Note: these guidelines are curated for Flatpak use-cases, they don’t cover anything else. Don’t forget to consult the [official documentation](https://www.freedesktop.org/software/appstream/docs/chap-Metadata.html) for more in-depth info.
 
-### Making sure `appstream-util` is up-to-date
+### Use Flathub's `appstream-util`
 
-Depending on your distribution, it might be a good idea to use the `appstream-util` from the SDK instead, to get an updated one. You can do so easily with a simple:
+Flathub uses modified `appstream-util` to validate AppData during build. To run the same check locally, you can install and run it with a simple:
 
 ```
-$ flatpak run --filesystem=host --share=network org.freedesktop.Sdk//18.08
-sh-4.4$ appstream-util --version
-Version:	0.7.13
+$ flatpak install flathub org.freedesktop.appstream-glib
+$ flatpak run org.freedesktop.appstream-glib validate tld.domain.appid.appdata.xml
+tld.domain.appid.appdata.xml: OK
 ```
 
 ### Path and filename
