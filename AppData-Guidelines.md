@@ -10,13 +10,13 @@ Flathub uses modified `appstream-util` to validate AppData during build. To run 
 
 ```
 $ flatpak install flathub org.freedesktop.appstream-glib
-$ flatpak run org.freedesktop.appstream-glib validate tld.domain.appid.appdata.xml
-tld.domain.appid.appdata.xml: OK
+$ flatpak run org.freedesktop.appstream-glib validate tld.domain.appid.metainfo.xml
+tld.domain.appid.metainfo.xml: OK
 ```
 
 ### Path and filename
 
-Place the AppData file into `/app/share/metainfo/`, name it `%{id}.appdata.xml`, where `%{id}` is the [#ID](#id).
+Place the AppData file into `/app/share/metainfo/`, name it `%{id}.metainfo.xml`, where `%{id}` is the [#ID](#id).
 
 The old path is `/app/share/appdata/`—you needn’t fix this, it’ll work, but bonus points if you do.
 
