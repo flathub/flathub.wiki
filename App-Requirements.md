@@ -35,6 +35,10 @@ This ensures that the build is reproducible, since tag can change their values o
 
 Accessing the network is not allowed during the build process, to download extra files, everything that an app requires must be included within the manifest. There is a [community provided set of tools](https://github.com/flatpak/flatpak-builder-tools) to make this easier for some projects (such as npm) that would traditionally want to access the network.
 
+### External data checker
+
+If application is distributed under proprietary license and uses `extra-data` to avoid redistribution, it shall specify `x-checker-data` key to be automatically scanned for URL changes and new releases. Example usage is described in the [flatpak-external-data-checker's documentation](https://github.com/flathub/flatpak-external-data-checker#changes-to-flatpak-manifests).
+
 ### Branches and runtimes
 
 Flathub always builds in the flatpak branchname `"stable"` and it always passes
