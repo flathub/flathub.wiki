@@ -78,7 +78,16 @@ There may come a point where an application is no longer maintained. In order to
 }
 ```
 
-Please also try and contact a flathub admin to archive the repo by either via pinging them in issues, IRC, or emailing flathub-admins@lists.freedesktop.org
+If the application has been renamed, you can additionally include `end-of-life-rebase` with the new ID.
+
+```json
+{
+  "end-of-life": "The application has been renamed to...",
+  "end-of-life-rebase": "the.new.appid"
+}
+```
+
+Please also try to contact a flathub admin to archive the repo by either via pinging them in issues, IRC, or emailing flathub-admins@lists.freedesktop.org
 
 ### Automatic publishing delay
 
