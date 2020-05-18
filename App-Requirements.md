@@ -16,7 +16,7 @@ Each application should have a unique application ID, following the standard rev
 ### Repository layout
 
 The manifest must be at the top level and named after the application ID with the extension
-.json. All patches and data files required also go in the repository.
+.json, .yml or .yaml. All patches and data files required also go in the repository.
 
 ### Stable releases, reproducible builds
 
