@@ -18,7 +18,7 @@ This manifest may import other manifest files in the same repository. It's quite
 ### Acceptable, but should be submitted upstream
 
 - Any patches necessary to build and run the application in the Flatpak environment
-- Additional metadata files (`com.example.MyCoolApp.appdata.xml` and `com.example.MyCoolApp.desktop`) which are mandatory for Flathub apps but not shipped by some (primarily cross-platform) applications
+- Additional metadata files (`com.example.MyCoolApp.metainfo.xml` and `com.example.MyCoolApp.desktop`) which are mandatory for Flathub apps but not shipped by some (primarily cross-platform) applications
 
 ### Strongly discouraged
 
