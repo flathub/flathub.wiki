@@ -14,7 +14,13 @@ Finally, Flathub can help with exposure for applications, through software cente
 
 Flathub is primarily intended for use by developers who want to distribute desktop apps on Linux. Apps must either be redistributable or be available as a third party download.
 
-If you are responsible for a proprietary app that you would like to distribute through Flathub, we’d love to speak to you, and would encourage you to [contact the Flathub admins](mailto:flathub@lists.freedesktop.org).
+If you are responsible for a commercial app that you would like to distribute through Flathub, you are also welcome to submit it through this process, provided that the following requirements are met:
+ - The app is permitted to be redistributed by Flathub and other third parties (mirrors, CDN, hardware donors, etc)
+ - The project license is correctly referenced in the metadata in the [appstream project_license tag](https://www.freedesktop.org/software/appstream/docs/chap-Metadata.html#tag-project_license)
+
+Note that at present, we have no mechanism to process payments for app publishers. In-app purchases, subscriptions or upgrades are acceptable provided that the [OARS metadata](https://hughsie.github.io/oars/generate.html#money) correctly reflects that such purchases are available.
+
+If you have any other queries about publishing a commercial app, we’d love to speak to you and would encourage you to [contact the Flathub admins](mailto:flathub@lists.freedesktop.org).
 
 ## How to submit an app
 
