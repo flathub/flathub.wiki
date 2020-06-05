@@ -47,7 +47,7 @@ If an application that belongs to you is being distributed without your involvem
 
 ## There’s an app that I’d like to see on Flathub, but I’m not the developer
 
-If there’s an app that you'd like to be distributed on Flathub, the best first course of action is to approach the app’s developers and ask them to submit it. If this doesn’t work, feel free to get in touch with the Flatpak community to discuss options.
+If there’s an app that you'd like to be distributed on Flathub, the best first course of action is to approach the app’s developers and ask them to submit it. Remember that for some projects or communities, this may be the first that they have heard of the Flatpak technology or interacted with somebody who advocates it. When you are making such requests, please be aware that the people you are talking to may be forming their first impressions of Flatpak as a technology and a community. Always remain respectful, patient and courteous even if you face skepticism or dissenting opinions. You can also start a thread on the [https://discourse.flathub.org/c/requests/5](Flathub forum) to find whether others are interested in using, helping to build or advocate for the app in Flatpak format.
 
 ## Getting help
 
