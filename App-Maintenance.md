@@ -99,6 +99,9 @@ The default is to publish successfully built (non-test) builds after 3 hours. If
 }
 ```
 
+### Download statistics
+Flathub publishes download statistics for every app or runtime. The raw JSON files are available at [flathub.org/stats](https://flathub.org/stats/). These break out app downloads and updates. Some community members generously provide front ends to interpret the data and make it more useful for app developers at [https://ahayzen.com/direct/flathub.html](https://ahayzen.com/direct/flathub.html) and [https://klausenbusk.github.io/flathub-stats/](https://klausenbusk.github.io/flathub-stats/)
+
 ## Getting Help
 
 If anything is not working or there is some behaviour you don’t understand, come to the `#flatpak` channel on Freenode or start a discussion on the [Flathub forum](https://discourse.flathub.org/).
