@@ -128,7 +128,7 @@ Note: for some of these, e.g. the above-mentioned, adding them manually is the o
 
 ### Content
 
-For the quick guidelines for the actual content (descriptions, screeshots), see the Appstream [docs](https://www.freedesktop.org/software/appstream/docs/chap-Quickstart.html).
+For the quick guidelines for the actual content (descriptions, screenshots), see the Appstream [docs](https://www.freedesktop.org/software/appstream/docs/chap-Quickstart.html).
 
 ### Licence
 All appdata must contain a valid SPDX licence. However there isn't an [SPDX licence](https://spdx.org/licenses/) for proprietary software. By convention you should use `LicenseRef-proprietary` in this case. 
