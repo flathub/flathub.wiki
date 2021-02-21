@@ -34,7 +34,7 @@ For cross-platform applications which have a policy of not including platform-sp
 
 ## Buildbot
 
-There is a Buildbot instance running on https://flathub.org/builds, which monitors the GitHub repositories. Each time that `master` or `beta` branch changes it queues a build of the application, and if the build succeeds on all the architectures, then a test repository is generated where you can download and test the build. The build is  published (i.e. signed and imported) into the Flathub Flatpak repo manually (via the web ui) or automatically after 24 hours (by default), and the build will be available to your users.
+There is a Buildbot instance running on https://flathub.org/builds, which monitors the GitHub repositories. Each time that `master` or `beta` branch changes it queues a build of the application, and if the build succeeds on all the architectures, then a test repository is generated where you can download and test the build. The build is  published (i.e. signed and imported) into the Flathub Flatpak repo manually (via the web ui) or automatically after 3 hours (by default), and the build will be available to your users.
 
 You can track your build status, follow the build log for current and historic builds, start builds or publishe build on the Buildbot instance website. 
 
