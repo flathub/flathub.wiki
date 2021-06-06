@@ -51,4 +51,4 @@ If there’s an app that you'd like to be distributed on Flathub, the best first
 
 ## Getting help
 
-If you are unsure about the process of submitting an app to Flathub, or are experiencing issues fulfilling all the requirements, you can contact the Flatpak community for help. General queries can be made on community channels, such as the IRC channel (ircs://chat.freenode.net/flatpak) and mailing list. For more sensitive issues, please use the private Flathub admins mailing list.
+If you are unsure about the process of submitting an app to Flathub, or are experiencing issues fulfilling all the requirements, you can contact the Flatpak community for help. General queries can be made on community channels, such as the [matrix channel](https://matrix.to/#/#flatpak:matrix.org) and [discourse](https://discourse.flathub.org/). For more sensitive issues, please use the private Flathub admins mailing list.
