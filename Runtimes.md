@@ -19,7 +19,7 @@ However, in order to give developers the choice of the most suitable environment
 * **Reproducibility**: the ostree commit for the runtime must contain the relevant metadata (eg git hashes etc) necessary to fetch the corresponding source for all of the constituent modules included within the runtime
 * **Architectures**: 64-bit Intel and 64-bit ARM are required
 * **CI/CD workflow**: Flathub uploads must be automated as a part of the regular build/update process for the runtime, so that security updates are not delayed
-* **GL drivers**: including glvnd and ensuring compatibility with the `org.freedesktop.Platform.GL` extension point for external GL drivers is strongly recommended to ensure broadest compatibility with user systems, except where your runtime provides similar drivers (eg Mesa drivers may be bundled rather than used via an extension)
+* **GL drivers**: runtimes must provide compatibility with the `org.freedesktop.Platform.GL//1.4` extension point for external GL drivers to ensure broadest compatibility with user systems, except where your runtime provides similar drivers - eg Mesa drivers can be bundled or provided via your own extension. use of glvnd is recommended.
 * **Usage**: after a grace period of at least 3 months, runtimes which are not used by any apps on Flathub may be retired at the discretion of the Flathub administrators
 
 ## Submission process
