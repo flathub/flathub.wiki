@@ -86,7 +86,9 @@ It is fine to patch dependencies, but please send these upstream wherever possib
 
 ### Desktop integration
 
-Flathub is primarily focused on graphical desktop applications and not CLI/TUI applications. The following requirements ensure effective desktop integration.
+Flathub is primarily focused on graphical desktop applications and they have the following expectations to ensure effective desktop integration.
+
+Do note that CLI applications do not require a `.desktop` file but TUI applications *should* have a `.desktop` file with `Terminal=true`.
 
 #### Appstream
 
