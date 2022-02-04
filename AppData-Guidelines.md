@@ -111,17 +111,6 @@ Use the [OARS website](https://hughsie.github.io/oars/generate.html) to generate
 <content_rating type="oars-1.1" />
 ```
 
-### Kudos
-
-Currently GNOME Software specific, they act as a kind of “awesomeness score” for you app. Many of them get added automatically by `appstream-builder`, you can check which in the [generated output](#checking-the-generated-output). If you feel like you’re [missing some](https://gitlab.gnome.org/GNOME/gnome-software/blob/master/doc/kudos.md) which your software deserves, you can add them manually:
-
-```xml
-<kudos>
-  <kudo>ModernToolkit</kudo>
-  <kudo>UserDocs</kudo>
-</kudos>
-```
-
 Note: for some of these, e.g. the above-mentioned, adding them manually is the only way to get them. But beware:
 
 > Although, please bear in mind any application that is found cheating, i.e. adding kudos artificially will have **all** the kudos manually removed with a blacklist rule in the AppStream builder.
