@@ -82,7 +82,7 @@ If the application has been renamed, you can additionally include `end-of-life-r
 
 ```json
 {
-  "end-of-life": "The application has been renamed to...",
+  "end-of-life": "The application has been renamed to the.new.appid.",
   "end-of-life-rebase": "the.new.appid"
 }
 ```
