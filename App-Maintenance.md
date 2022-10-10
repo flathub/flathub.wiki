@@ -89,17 +89,8 @@ If the application has been renamed, you can additionally include `end-of-life-r
 
 Please also try to contact a flathub admin to archive the repo by either via pinging them in issues, IRC, or emailing flathub-admins@lists.freedesktop.org
 
-### Automatic publishing delay
-
-The default is to publish successfully built (non-test) builds after 3 hours. If you want to do this more often, create a `flathub.json` file with these contents:
-
-```json
-{
-  "publish-delay-hours": 2
-}
-```
-
 ### Download statistics
+
 Flathub publishes download statistics for every app or runtime. The raw JSON files are available at [flathub.org/stats](https://flathub.org/stats/). These break out app downloads and updates. Some community members generously provide front ends to interpret the data and make it more useful for app developers at [https://ahayzen.com/direct/flathub.html](https://ahayzen.com/direct/flathub.html) and [https://klausenbusk.github.io/flathub-stats/](https://klausenbusk.github.io/flathub-stats/)
 
 ## Getting Help
