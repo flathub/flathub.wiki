@@ -1,1 +1,1 @@
-This document has move to https://docs.flathub.org/docs/for-team-members/review
+This document has moved to https://docs.flathub.org/docs/for-team-members/review
