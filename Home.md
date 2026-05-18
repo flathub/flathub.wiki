@@ -1,1 +1,1 @@
-All documentation has been migrated to https://docs.flathub.org/
+All documentation has been migrated to https://docs.flathub.org/. Any new documentation should be contributed to the [documentation repository](https://github.com/flathub-infra/documentation).
